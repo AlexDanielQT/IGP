@@ -1,0 +1,130 @@
+/* ============================================================
+   Sistema de temas — IGP UNA Puno
+   Cada tema se activa con una clase en <html> (ver ThemeContext).
+   "Claro" es el valor por defecto en :root, no necesita clase.
+   ============================================================ */
+
+:root {
+  color-scheme: light;
+
+  --color-bg: #ffffff;
+  --color-bg-secondary: #eef1f5;
+  --color-text: #1a1a1a;
+  --color-text-secondary: #5b6472;
+  --color-border: #e2e5ea;
+
+  --color-primary: #16305c;
+  --color-primary-text: #ffffff;
+  --color-accent: #a8860a;
+
+  --color-error: #dc2626;
+  --color-error-bg: #fee2e2;
+  --color-success: #16a34a;
+  --color-success-bg: #dcfce7;
+
+  --color-focus: #2563eb;
+}
+
+/* -----------------------------------------------------------
+   OSCURO — preferencia visual/comodidad. NO reemplaza a
+   Alto Contraste; son necesidades distintas.
+   ----------------------------------------------------------- */
+.theme-dark {
+  color-scheme: dark;
+
+  --color-bg: #121417;
+  --color-bg-secondary: #1c1f24;
+  --color-text: #e8eaed;
+  --color-text-secondary: #9aa0a6;
+  --color-border: #33383f;
+
+  --color-primary: #6d9eeb;
+  --color-primary-text: #0b1220;
+  --color-accent: #e0b84b;
+
+  --color-error: #f87171;
+  --color-error-bg: #3b1414;
+  --color-success: #4ade80;
+  --color-success-bg: #10281a;
+
+  --color-focus: #93c5fd;
+}
+
+/* -----------------------------------------------------------
+   ALTO CONTRASTE — cumplimiento WCAG AAA. Sin grises
+   intermedios: todo el texto es blanco puro sobre negro puro.
+   ----------------------------------------------------------- */
+.theme-high-contrast {
+  color-scheme: dark;
+
+  --color-bg: #000000;
+  --color-bg-secondary: #0d0d0d;
+  --color-text: #ffffff;
+  --color-text-secondary: #ffffff;
+  --color-border: #ffffff;
+
+  --color-primary: #ffff00;
+  --color-primary-text: #000000;
+  --color-accent: #00ffff;
+
+  --color-error: #ff453a;
+  --color-error-bg: #330000;
+  --color-success: #32d74b;
+  --color-success-bg: #00330a;
+
+  --color-focus: #00ffff;
+}
+
+/* -----------------------------------------------------------
+   PROTANOPIA / DEUTERANOPIA — ceguera rojo-verde (~99% de
+   los casos de daltonismo). Comparten estrategia: nunca usar
+   rojo vs. verde para dar significado; se apoyan en el eje
+   azul-naranja (paleta Okabe-Ito).
+   ----------------------------------------------------------- */
+.theme-protanopia,
+.theme-deuteranopia {
+  color-scheme: light;
+
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f2f2f2;
+  --color-text: #1a1a1a;
+  --color-text-secondary: #595959;
+  --color-border: #d9d9d9;
+
+  --color-primary: #0072b2;
+  --color-primary-text: #ffffff;
+  --color-accent: #e69f00;
+
+  --color-error: #d55e00;
+  --color-error-bg: #fde9dc;
+  --color-success: #009e73;
+  --color-success-bg: #d9f5ec;
+
+  --color-focus: #cc79a7;
+}
+
+/* -----------------------------------------------------------
+   TRITANOPIA — ceguera azul-amarilla (poco común). Aquí el
+   canal rojo-verde funciona normal, así que se evita el eje
+   azul-amarillo y se usa rojo/verde/naranja para estados.
+   ----------------------------------------------------------- */
+.theme-tritanopia {
+  color-scheme: light;
+
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f5f2f2;
+  --color-text: #1a1a1a;
+  --color-text-secondary: #595959;
+  --color-border: #ddd9d9;
+
+  --color-primary: #b3001b;
+  --color-primary-text: #ffffff;
+  --color-accent: #e8590c;
+
+  --color-error: #862e9c;
+  --color-error-bg: #f7e6fa;
+  --color-success: #2f9e44;
+  --color-success-bg: #ebfbee;
+
+  --color-focus: #1c1c1c;
+}
